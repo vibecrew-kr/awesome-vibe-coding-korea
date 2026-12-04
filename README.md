@@ -43,6 +43,7 @@ App Builders
 - "Lovable" (https://lovable.dev) — 자연어 기반 웹 앱 빌더
 - "Replit" (https://replit.com) — AI 기반 앱 개발 및 배포 환경
 - "v0" (https://v0.dev) — Vercel의 AI 웹 개발 도구
+- "Kliv" (https://kliv.dev/ko) — 자연어로 설명하면 데이터베이스, 로그인, 결제, 호스팅까지 갖춘 웹 앱을 만드는 AI 앱 빌더 (한국어 지원)
 
 ---
 
